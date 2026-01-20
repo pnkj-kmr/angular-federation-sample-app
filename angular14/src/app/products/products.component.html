@@ -1,0 +1,28 @@
+<section class="products-hero">
+  <div class="container">
+    <h1>Our Products</h1>
+    <p class="lead">Comprehensive AI-powered solutions for IT operations and service management</p>
+  </div>
+</section>
+
+<section class="products-content">
+  <div class="container">
+    <p class="intro-text">Our scalable products can be deployed on-premises, cloud, or hybrid – making it convenient to manage IT, non-IT, and service infrastructure across multiple locations. You can leverage our fully integrated platform for end-to-end modernization of IT operations.</p>
+    
+    <div class="products-grid">
+      <div class="product-card" *ngFor="let product of products">
+        <div class="product-icon">{{ product.icon }}</div>
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.description }}</p>
+        <a href="#" class="learn-more">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Find out how we can accelerate your digital transformation journey</h2>
+    <button class="btn btn-primary">Talk to Sales</button>
+  </div>
+</section>

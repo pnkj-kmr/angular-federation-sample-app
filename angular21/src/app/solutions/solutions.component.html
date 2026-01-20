@@ -1,0 +1,35 @@
+<section class="solutions-hero">
+  <div class="container">
+    <h1>Solutions for Your Business</h1>
+    <p class="lead">Transform your IT operations with Infraon's comprehensive platform</p>
+  </div>
+</section>
+
+<section class="solutions-content">
+  <div class="container">
+    <div class="solutions-grid">
+      <div class="solution-card" *ngFor="let solution of solutions">
+        <h3>{{ solution.title }}</h3>
+        <p>{{ solution.description }}</p>
+      </div>
+    </div>
+
+    <div class="testimonials-section">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="quote">"Infraon provides an excellent solution to monitor network and applications. It's very simple to track and resolve any kind of network performance issue."</p>
+          <p class="author">Technical Manager, Professional Services</p>
+        </div>
+        <div class="testimonial-card">
+          <p class="quote">"Everest solved our biggest problem of frequent unpredictable downtimes by proactively monitoring the health and performance of links & devices."</p>
+          <p class="author">Jitendra, Cloudnine Hospitals</p>
+        </div>
+        <div class="testimonial-card">
+          <p class="quote">"Infraon provides a really good automation tool for ITSM efficiency – from incident management and release management to problem handling."</p>
+          <p class="author">Rajesh T, Manager</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
