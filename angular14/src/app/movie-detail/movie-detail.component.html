@@ -1,0 +1,50 @@
+<div class="movie-detail-container">
+  <div *ngIf="loading" class="loading">
+    <p>Loading movie details...</p>
+  </div>
+
+  <div *ngIf="!loading && !movie" class="error">
+    <p>Movie not found. Redirecting to movie list...</p>
+  </div>
+
+  <div *ngIf="!loading && movie" class="movie-detail">
+    <button class="back-button" (click)="goBack()">← Back to Movies</button>
+    
+    <div class="movie-detail-content">
+      <div class="movie-poster-large">
+        <img [src]="movie.poster" [alt]="movie.title">
+      </div>
+      
+      <div class="movie-details">
+        <h1 class="movie-title-large">{{ movie.title }}</h1>
+        
+        <div class="movie-meta">
+          <span class="year">{{ movie.year }}</span>
+          <span class="separator">•</span>
+          <span class="duration">{{ movie.duration }}</span>
+          <span class="separator">•</span>
+          <span class="rating-large">⭐ {{ movie.rating }}/10</span>
+        </div>
+
+        <div class="movie-genres-large">
+          <span *ngFor="let genre of movie.genre" class="genre-tag-large">{{ genre }}</span>
+        </div>
+
+        <div class="movie-info-section">
+          <h3>Director</h3>
+          <p>{{ movie.director }}</p>
+        </div>
+
+        <div class="movie-info-section">
+          <h3>Cast</h3>
+          <p>{{ movie.actors.join(', ') }}</p>
+        </div>
+
+        <div class="movie-info-section">
+          <h3>Plot</h3>
+          <p class="plot-text">{{ movie.plot }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

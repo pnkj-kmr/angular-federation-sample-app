@@ -1,0 +1,27 @@
+<div class="movie-list-container">
+  <h2 class="page-title">Popular Movies</h2>
+  
+  <div *ngIf="loading" class="loading">
+    <p>Loading movies...</p>
+  </div>
+
+  <div *ngIf="!loading" class="movie-grid">
+    <div 
+      *ngFor="let movie of movies" 
+      class="movie-card"
+      (click)="onMovieClick(movie.id)"
+    >
+      <div class="movie-poster">
+        <img [src]="movie.poster" [alt]="movie.title">
+        <div class="rating-badge">{{ movie.rating }}</div>
+      </div>
+      <div class="movie-info">
+        <h3 class="movie-title">{{ movie.title }}</h3>
+        <p class="movie-year">{{ movie.year }}</p>
+        <div class="movie-genres">
+          <span *ngFor="let genre of movie.genre" class="genre-tag">{{ genre }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
