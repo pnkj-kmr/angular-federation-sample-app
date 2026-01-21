@@ -1,5 +1,5 @@
 {
-  "name": "infraon-app",
+  "name": "movie-app",
   "version": "1.0.0",
   "scripts": {
     "ng": "ng",
@@ -22,8 +22,6 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@angular-architects/module-federation": "^20.0.0",
-    "@angular-architects/native-federation": "^21.0.4",
     "@angular-devkit/build-angular": "^21.0.0",
     "@angular/cli": "~21.0.0",
     "@angular/compiler-cli": "^21.0.0",

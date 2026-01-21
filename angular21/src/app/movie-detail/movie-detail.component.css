@@ -1,0 +1,143 @@
+.movie-detail-container {
+  width: 100%;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.back-button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: background 0.3s ease;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  background: #5568d3;
+}
+
+.movie-detail-content {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.movie-poster-large {
+  width: 100%;
+  max-width: 200px;
+  height: 100px;
+  overflow: hidden;
+}
+
+.movie-poster-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.movie-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.movie-title-large {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.movie-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.separator {
+  color: #ccc;
+}
+
+.rating-large {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.movie-genres-large {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.genre-tag-large {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.movie-info-section {
+  margin-top: 0.5rem;
+}
+
+.movie-info-section h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.movie-info-section p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.plot-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+@media (max-width: 968px) {
+  .movie-detail-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .movie-poster-large {
+    max-width: 200px;
+    height: 100px;
+    margin: 0 auto;
+  }
+
+  .movie-title-large {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .movie-meta {
+    justify-content: center;
+  }
+}
