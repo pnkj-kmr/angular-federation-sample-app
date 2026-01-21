@@ -3,7 +3,7 @@
 	"version": 1,
 	"newProjectRoot": "projects",
 	"projects": {
-		"everest-org-app": {
+		"angular14-app": {
 			"projectType": "application",
 			"schematics": {},
 			"root": "",
@@ -13,7 +13,7 @@
 				"build": {
 					"builder": "@angular-devkit/build-angular:browser",
 					"options": {
-						"outputPath": "dist/everest-org-app",
+						"outputPath": "dist/angular14-app",
 						"index": "src/index.html",
 						"main": "src/main.ts",
 						"polyfills": "src/polyfills.ts",
@@ -56,14 +56,14 @@
 			"serve": {
 				"builder": "@angular-devkit/build-angular:dev-server",
 				"options": {
-					"browserTarget": "everest-org-app:build"
+					"browserTarget": "angular14-app:build"
 				},
 				"configurations": {
 					"production": {
-						"browserTarget": "everest-org-app:build:production"
+						"browserTarget": "angular14-app:build:production"
 					},
 					"development": {
-						"browserTarget": "everest-org-app:build:development"
+						"browserTarget": "angular14-app:build:development"
 					}
 				},
 				"defaultConfiguration": "development"

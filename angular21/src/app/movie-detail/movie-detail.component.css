@@ -10,7 +10,7 @@
 }
 
 .back-button {
-  background: #667eea;
+  background: #4A4D71;
   color: white;
   border: none;
   padding: 0.75rem 1.5rem;
@@ -23,7 +23,7 @@
 }
 
 .back-button:hover {
-  background: #5568d3;
+  background: #3a3d5f;
 }
 
 .movie-detail-content {
@@ -89,7 +89,7 @@
 }
 
 .genre-tag-large {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4A4D71 0%, #3a3d5f 100%);
   color: white;
   padding: 0.5rem 1rem;
   border-radius: 20px;
